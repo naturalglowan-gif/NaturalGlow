@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Natural Glow</title>
+</head>
+<body><!DOCTYPE html>
+<html lang="es">
+<head>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+   <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natural Glow - Skincare Orgánico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f0f6fa; /* azul cielo muy claro */
+      color: #0b1e3f; /* azul marino oscuro */
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b1e3f, #1f4e79);
+      color: #ffffff;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #cfe3f2;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      color: #0b1e3f;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 600;
+      transition: color 0.3s, border-bottom 0.3s;
+    }
+
+    nav a:hover {
+      color: #1f4e79;
+      border-bottom: 2px solid #1f4e79;
+    }
+
+    section {
+      padding: 60px 80px;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #0b1e3f;
+    }
+
+    section p, section ul {
+      text-align: center;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    /* --- Productos --- */
+    .productos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .producto {
+      background-color: #ffffff;
+      border: 1px solid #d8e1eb;
+      border-radius: 10px;
+      width: 280px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .producto h3 {
+      margin: 10px 0;
+      color: #1f4e79;
+    }
+
+    .producto p {
+      margin: 5px 15px;
+    }
+
+    /* --- Formulario de contacto --- */
+    .contacto {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .contacto label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: 600;
+      color: #0b1e3f;
+    }
+
+    .contacto input, .contacto textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #b3cde0;
+      border-radius: 6px;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .contacto button {
+      margin-top: 15px;
+      background-color: #1f4e79;
+      color: #ffffff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background-color 0.3s;
+    }
+
+    .contacto button:hover {
+      background-color: #163a5d;
+    }
+
+    footer {
+      background: linear-gradient(135deg, #0b1e3f, #1f4e79);
+      color: #ffffff;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .redes a {
+      color: #ffffff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .redes a:hover {
+      color: #a8c6e5;
+    }
+
+    /* --- Animaciones suaves --- */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      section {
+        padding: 30px 20px;
+      }
+
+      .productos {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav a {
+        margin: 0 10px;
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Natural Glow</h1>
+    <p>Skincare Orgánico y Belleza Natural</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#redes">Redes Sociales</a>
+  </nav>
+
+  <section id="inicio" class="fade-in">
+    <h2>Bienvenida a Natural Glow</h2>
+    <p>Cuida tu piel con productos orgánicos y naturales, elaborados con amor y conciencia.
+Cada producto ha sido diseñado para nutrir, proteger y realzar tu belleza natural.</p>
+  </section>
+
+  <section id="servicios" class="fade-in">
+    <h2>Servicios</h2>
+    <ul>
+      <li>🌿 Asesorías personalizadas de skincare.</li>
+      <li>🧴 Kits de cuidado facial personalizados.</li>
+      <li>🚚 Envíos a todo el país.</li>
+    </ul>
+  </section>
+
+  <section id="productos" class="fade-in">
+    <h2>Productos Destacados</h2>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1601041465913-26fca8a4c8d1?w=500&h=400&fit=crop" alt="Sérum facial orgánico">
+        <h3>Sérum Facial Hidratante</h3>
+        <p>Con ácido hialurónico y extractos botánicos para una hidratación profunda.</p>
+        <p><strong>$25.00</strong></p>
+      </div>
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1620912189866-9f5e1d5d93f3?w=500&h=400&fit=crop" alt="Crema facial nutritiva">
+        <h3>Crema Facial Nutritiva</h3>
+        <p>Formulada con aloe vera, manteca de karité y aceite de jojoba.</p>
+        <p><strong>$30.00</strong></p>
+      </div>
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1606813907291-76b1c9f3e24c?w=500&h=400&fit=crop" alt="Mascarilla facial orgánica">
+        <h3>Mascarilla de Arcilla Azul</h3>
+        <p>Desintoxica, suaviza y mejora la textura de tu piel naturalmente.</p>
+        <p><strong>$20.00</strong></p>
+      </div>
+      <div class="producto">
+        <img src="https://images.unsplash.com/photo-1612010167103-99e8f1a8c6bb?w=500&h=400&fit=crop" alt="Tónico facial de rosas">
+        <h3>Tónico Facial Calmante</h3>
+        <p>Refresca e hidrata la piel con agua de rosas y manzanilla orgánica.</p>
+        <p><strong>$22.00</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="fade-in">
+    <h2>Contáctanos</h2>
+    <div class="contacto">
+      <form id="formContacto">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="redes" class="fade-in">
+    <h3>Síguenos en Redes Sociales</h3>
+    <div class="redes">
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">TikTok</a>
+    </div>
+    <p>© 2025 Natural Glow - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    // Efecto de aparición suave al hacer scroll
+    const elements = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    });
+    elements.forEach(el => observer.observe(el));
+
+    // Envío del formulario por WhatsApp
+    document.getElementById("formContacto").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      const mensaje = document.getElementById("mensaje").value;
+      const whatsapp = "https://wa.me/5215555555555?text=Hola,%20soy%20" + encodeURIComponent(nombre) + "%20y%20quiero%20más%20información.%20Mensaje:%20" + encodeURIComponent(mensaje);
+      window.open(whatsapp, "_blank");
+    });
+  </script>
+
+
+</body>
+</html>
